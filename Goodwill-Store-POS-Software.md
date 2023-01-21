@@ -1,0 +1,1 @@
+Go easy when it comes to managing the day to day operations of your goodwill store by utilizing [goodwill store POS software](https://tagrain.com/goodwill-charity-store-pos-software/) from Tagrain.com. We are the reliable end to end retail management software for every size of retailer. What’s more, pay only for the features you use.
