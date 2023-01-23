@@ -1,0 +1,1 @@
+Look no further than cloud based [fashion retail POS solutions](https://tagrain.com/fashion-boutique-pos-software/) from Tagrain.com when it comes to giving more efficiency and functionality to your fashion business. Our innovative POS solution drives customer acquisition, increase average order size and makes the dream of long lasting, loyal customer relationships a reality.
