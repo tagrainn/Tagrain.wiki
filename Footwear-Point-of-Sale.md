@@ -1,0 +1,1 @@
+Turn to the best [footwear point of sale](https://tagrain.com/footwear-store-pos-software/) by Tagrain.com and experience more efficiency and functionality while managing your business. We make your business more competitive through easy to use, lightning-fast technologies for selling, merchandising, inventory management and pricing to make your life easier.
