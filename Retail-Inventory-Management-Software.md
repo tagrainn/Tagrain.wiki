@@ -1,0 +1,1 @@
+Go easy when it comes to managing the day to day operations of your store by utilizing retail inventory management software from Tagrain.com. We are the reliable end to end retail management software for every size of retailer. What’s more, pay only for the features you use. Visit https://tagrain.com/pos-inventory-management-system/
