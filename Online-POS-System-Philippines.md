@@ -1,0 +1,1 @@
+Get the additional power to manage the day to day operation of your store in a more efficient and functional way by switching to online POS system in Philippines from Tagrain.com. We are the reliable end to end retail management software for every size of retailer. What’s more, pay only for the features you use. Visit https://tagrain.com/ph/
